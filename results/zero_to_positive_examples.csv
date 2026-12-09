@@ -1,0 +1,4 @@
+﻿a,b,c,perturbation,a_new,b_new,c_new,N_old,N_new,S_strict,S_regularized
+0,7,2,c-1,0,7,1,0,1,infinity,2.0
+0,7,6,a-1,6,7,6,0,3,infinity,0.5
+1,7,0,a-1,0,7,0,0,6,infinity,6.0
